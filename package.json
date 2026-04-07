@@ -1,0 +1,12 @@
+{
+  "name": "virtual-cosmos",
+  "version": "1.0.0",
+  "scripts": {
+    "dev:backend": "cd backend && node index.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
